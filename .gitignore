@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+edis_problem_statement_and_diagrams/
+data_downloading_scripts/
