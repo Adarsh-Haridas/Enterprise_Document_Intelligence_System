@@ -1,0 +1,33 @@
+# Direct dependencies, generated from pyproject.toml. Keep the two in sync.
+bleach>=6.4.0
+cachetools>=8.0.5
+chromadb>=1.5.9
+docx2txt>=0.10
+email-validator>=2.4.0
+fastapi>=0.168.1
+fastembed>=0.10.0
+groq>=1.7.0
+huggingface-hub>=2.7.0
+langchain-core>=1.9.5
+langchain-google-genai>=4.6.0
+langchain-groq>=1.2.1
+langchain-openai>=1.8.10
+langgraph>=1.3.4
+markdown>=3.11.4
+pydantic>=2.14.4
+pyjwt>=2.15.1
+pymupdf>=2.2
+python-docx>=1.2.0
+python-dotenv>=1.2.4
+reportlab>=5.1.3
+requests>=2.34.2
+streamlit>=1.68.0
+structlog>=26.1.0
+uvicorn>=0.58.0
+
+# Also in pyproject.toml now; listed here for the Docker build (from the author's list).
+python-multipart>=0.0.34   # FastAPI Form/UploadFile parsing
+langsmith>=0.16.0          # imported directly by app/utils/langsmith_tracing.py
+httpx>=0.27,<1             # imported directly by reranking.py and provider_errors.py
+# Patched implementation for transitive orjson imports. The Dockerfile excludes upstream orjson.
+meteorjson[orjson]==3.13.0
