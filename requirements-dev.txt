@@ -1,0 +1,6 @@
+# Runtime dependencies plus the tools CI uses for linting, tests and security checks.
+-r requirements.txt
+pytest
+flake8
+pip-audit
+bandit

@@ -22,13 +22,12 @@ RUN uv pip compile requirements.txt --no-emit-package orjson -o requirements.res
     && python -c "from importlib.metadata import distributions; import meteorjson, orjson; assert orjson is meteorjson; assert all(dist.metadata['Name'].lower() != 'orjson' for dist in distributions())"
 
 COPY app/ ./app/
-COPY documents/ ./documents/
 # The /docs page renders this file; without it the page returns a 500 error.
 COPY README.md ./README.md
 
 RUN groupadd --gid 10001 edis \
     && useradd --uid 10001 --gid edis --create-home edis \
-    && install -d -o edis -g edis /app/output /app/logs
+    && install -d -o edis -g edis /app/output /app/logs /app/documents
 
 VOLUME ["/app/output"]
 USER edis

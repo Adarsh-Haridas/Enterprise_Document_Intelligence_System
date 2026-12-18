@@ -1,0 +1,42 @@
+# Version control and tool/editor folders
+.git
+.github
+.gitignore
+.vscode/
+.idea/
+.agents
+.codex
+
+# Secrets: never bake keys into an image (pass them at runtime instead)
+.aws
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Local Python environments and caches
+env/
+.venv/
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Runtime data created by the app (the container gets its own /app/output volume)
+output/
+logs/
+documents/storage/
+runtime_data/
+
+# Not needed inside the image
+tests/
+deploy/
+Dockerfile
+.dockerignore
+requirements-dev.txt
+requirements*.resolved.txt
+data_downloading_scripts/
+documents_archived/
+edis_problem_statement_and_diagrams/
+handwritten_notes/
