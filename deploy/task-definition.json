@@ -49,11 +49,11 @@
       "secrets": [
         {
           "name": "OPENAI_API_KEY",
-          "valueFrom": "arn:aws:secretsmanager:eu-north-1:588376707681:secret:edis/prod-v1-ub0ZIe:OPENAI_API_KEY::"
+          "valueFrom": "arn:aws:secretsmanager:eu-north-1:588376707681:secret:edis/prod-v1-ITgApA:OPENAI_API_KEY::"
         },
         {
           "name": "HF_TOKEN",
-          "valueFrom": "arn:aws:secretsmanager:eu-north-1:588376707681:secret:edis/prod-v1-ub0ZIe:HF_TOKEN::"
+          "valueFrom": "arn:aws:secretsmanager:eu-north-1:588376707681:secret:edis/prod-v1-ITgApA:HF_TOKEN::"
         }
       ],
       "healthCheck": {
